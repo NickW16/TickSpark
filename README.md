@@ -1,11 +1,22 @@
 # Resource Tick
-A very simple AddOn that shows server ticks for better viewing of health and mana regeneration.
+
+A simple Turtle WoW (Vanilla 1.12) addon that shows a spark on the player mana bar to visualize your next resource tick or swing.
 
 ![Resource tick spark on the mana/rage/energy bar](screenshots/tick.png)
 
-If you would like to have more features added, please feel free to open an Issue
+## Behavior
 
-## Credits:
+- **Full HP and mana:** hidden.
+- **Auto-attacking:** shows your mainhand swing timer.
+- **Not auto-attacking, but HP is missing:** shows the 2-second server regen tick, synced to actual HP/mana regen gains so you can see when the next health tick will land.
+
+## Notes
+
+- Built for Vanilla/Turtle WoW (`Interface: 11200`).
+- Swing timing is best-effort (tracks auto-attack start/hits/misses and common swing-reset abilities like Heroic Strike, Cleave, Slam, Raptor Strike, and Maul).
+- Install by placing/symlinking the addon folder as `ResourceTick` in your `Interface/AddOns` directory (the `.toc` name must match the folder name).
+
+## Credits
 
 - [ManaTickTrackerPlus](https://github.com/DustinChecketts/ManaTickTrackerPlus) by DustinChecketts — original spark-on-mana-bar idea (MIT licensed).
 - [Eat & Run, Mana & Health Regen Tick](https://wago.io/DgEh8a3hj) — the WeakAura Kamisayo links, which inspired the health/mana regen tick approach.
