@@ -1,6 +1,6 @@
 # Resource Tick
 
-A simple Turtle WoW (Vanilla 1.12) addon that shows a spark on the player mana bar to visualize your next resource tick or swing.
+A simple and very minimalist Vanilla 1.12 (and Turtle WoW) addon that shows a spark on the player mana bar to visualize your next resource tick or swing.
 
 ![Resource tick spark on the mana/rage/energy bar](screenshots/tick.png)
 
@@ -12,9 +12,8 @@ A simple Turtle WoW (Vanilla 1.12) addon that shows a spark on the player mana b
 
 ## Notes
 
-- Built for Vanilla/Turtle WoW (`Interface: 11200`).
-- Swing timing is best-effort (tracks auto-attack start/hits/misses and common swing-reset abilities like Heroic Strike, Cleave, Slam, Raptor Strike, and Maul).
-- Install by placing/symlinking the addon folder as `ResourceTick` in your `Interface/AddOns` directory (the `.toc` name must match the folder name).
+- Built for Vanilla/Turtle WoW.
+- Swing timing tracks auto-attack start/hits/misses and common swing-reset abilities like Heroic Strike, Cleave, Slam, Raptor Strike, and Maul.
 
 ## Credits
 
