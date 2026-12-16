@@ -1,4 +1,4 @@
-# Resource Tick
+# TickSpark
 
 A simple and very minimalist Vanilla 1.12 (and Turtle WoW) addon that shows a spark on the player mana bar to visualize your next resource tick or swing.
 
