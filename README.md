@@ -19,3 +19,5 @@ A simple and very minimalist Vanilla 1.12 (and Turtle WoW) addon that shows a sp
 
 - [ManaTickTrackerPlus](https://github.com/DustinChecketts/ManaTickTrackerPlus) by DustinChecketts — original spark-on-mana-bar idea (MIT licensed).
 - [Eat & Run, Mana & Health Regen Tick](https://wago.io/DgEh8a3hj) — the WeakAura Kamisayo links, which inspired the health/mana regen tick approach.
+
+### Feel free to suggest changes or new features to the AddOn!
