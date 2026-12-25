@@ -1,6 +1,6 @@
 # TickSpark
 
-A simple and very minimalist Vanilla 1.12 (and Turtle WoW) addon that shows a spark on the player mana bar to visualize your next resource tick or swing.
+A very minimalistic Addon that shows a spark on the resource bar. It is mainly used to see the swing timer and regen times for better optimization of in-and-out combat.
 
 ![Resource tick spark on the mana/rage/energy bar](screenshots/tick.png)
 
