@@ -1,4 +1,5 @@
 ## Interface: 11200
 ## Title: TickSpark
 ## Notes: Shows a spark on the player mana bar for resource ticks and swing timer
+## Version: 0.1.0
 ResourceTick.lua
